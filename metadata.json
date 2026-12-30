@@ -1,5 +1,6 @@
 {
   "name": "VV Farming",
   "description": "A digital farming assistant platform connecting farmers, landowners, machine owners, and farm workers.",
-  "requestFramePermissions": ["geolocation"]
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

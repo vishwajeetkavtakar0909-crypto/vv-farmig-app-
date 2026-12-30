@@ -10,30 +10,72 @@
 }
 
 @layer base {
+  html,
   body {
-    @apply bg-stone-50 text-stone-900 font-sans transition-colors duration-300;
+    overscroll-behavior-y: none;
+    -webkit-tap-highlight-color: transparent;
+    font-size: 16px;
+  }
+  body {
+    @apply bg-stone-50 text-stone-900 font-sans transition-colors duration-200;
   }
   .dark body {
     @apply bg-stone-950 text-stone-100;
   }
 }
 
+/* Safe-area utilities for notched / gesture-bar Android & iOS screens */
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+.pl-safe {
+  padding-left: env(safe-area-inset-left, 0px);
+}
+.pr-safe {
+  padding-right: env(safe-area-inset-right, 0px);
+}
+
 .glass-card {
-  @apply bg-white/80 dark:bg-stone-900/80 backdrop-blur-md border border-white/20 dark:border-stone-800 shadow-sm;
+  @apply bg-white/85 dark:bg-stone-900/85 backdrop-blur-md border border-stone-200/60 dark:border-stone-800 shadow-sm;
 }
 
 .nav-item-active {
   @apply bg-primary text-white shadow-md;
 }
 
-.perspective-1000 {
-  perspective: 1000px;
+/* Disable hover scaling/lifts on touch devices for smooth scrolling */
+@media (hover: none) and (pointer: coarse) {
+  .touch-safe-card:hover {
+    transform: none !important;
+  }
 }
 
-.transform-style-3d {
-  transform-style: preserve-3d;
+@keyframes tabFadeSlide {
+  from {
+    opacity: 0.85;
+  }
+  to {
+    opacity: 1;
+  }
 }
 
-.backface-hidden {
-  backface-visibility: hidden;
+.tab-enter {
+  animation: tabFadeSlide 90ms ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .tab-enter {
+    animation: none !important;
+  }
 }

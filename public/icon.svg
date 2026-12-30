@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF7EC"/>
+      <stop offset="72%" stop-color="#F5F0DA"/>
+      <stop offset="100%" stop-color="#769936"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="52" fill="url(#bg)"/>
+  <!-- Orange sun dot -->
+  <circle cx="164" cy="96" r="10" fill="#EA580C"/>
+  <!-- First V (Orange #EA580C) -->
+  <path d="M46 92H74L97 148L118 96L129 108L107 170H82L46 92Z" fill="#EA580C"/>
+  <!-- Second V (Green #15803D) -->
+  <path d="M128 108L139 96L160 148L183 92H211L175 170H150L128 108Z" fill="#15803D"/>
+  <!-- Central sprout & two symmetrical leaves -->
+  <path d="M128 122V66" stroke="#15803D" stroke-width="8" stroke-linecap="round"/>
+  <path d="M128 76C124 52 104 42 84 44C84 64 98 80 128 76Z" fill="#15803D"/>
+  <path d="M128 76C132 52 152 42 172 44C172 64 158 80 128 76Z" fill="#15803D"/>
+  <!-- Farmland furrow lines -->
+  <path d="M68 184C96 170 128 170 156 184C168 190 178 192 188 190" stroke="#15803D" stroke-width="8" stroke-linecap="round"/>
+  <path d="M84 200C108 190 132 190 156 200" stroke="#15803D" stroke-width="7" stroke-linecap="round"/>
+  <path d="M104 214C120 208 136 208 152 214" stroke="#15803D" stroke-width="6" stroke-linecap="round"/>
+</svg>
